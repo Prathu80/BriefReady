@@ -1,0 +1,1671 @@
+
+> briefready@2.2.0 test
+> node --experimental-strip-types --test tests/*.test.ts
+
+TAP version 13
+# (node:1925) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/audit-2.2.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a ruled-out thing is not read as needed
+ok 1 - a ruled-out thing is not read as needed
+  ---
+  duration_ms: 15.00491
+  type: 'test'
+  ...
+# Subtest: a photo gallery is not supplied content
+ok 2 - a photo gallery is not supplied content
+  ---
+  duration_ms: 1.849849
+  type: 'test'
+  ...
+# Subtest: a disputed statement is not confirmed under another category
+ok 3 - a disputed statement is not confirmed under another category
+  ---
+  duration_ms: 2.036073
+  type: 'test'
+  ...
+# Subtest: quotes are exact slices of the request
+ok 4 - quotes are exact slices of the request
+  ---
+  duration_ms: 6.454078
+  type: 'test'
+  ...
+# (node:1932) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/brief.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: every demo quote exists in the request
+ok 5 - every demo quote exists in the request
+  ---
+  duration_ms: 0.735086
+  type: 'test'
+  ...
+# Subtest: brief never states unclear points as confirmed
+ok 6 - brief never states unclear points as confirmed
+  ---
+  duration_ms: 5.214962
+  type: 'test'
+  ...
+# Subtest: sending a logo is not a Definition of Done, and repeated lines are merged
+ok 7 - sending a logo is not a Definition of Done, and repeated lines are merged
+  ---
+  duration_ms: 0.677187
+  type: 'test'
+  ...
+# Subtest: counts and slot status
+ok 8 - counts and slot status
+  ---
+  duration_ms: 0.178233
+  type: 'test'
+  ...
+# Subtest: bad saved entries are dropped
+ok 9 - bad saved entries are dropped
+  ---
+  duration_ms: 0.40733
+  type: 'test'
+  ...
+# (node:1939) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/collab.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: language detection
+ok 10 - language detection
+  ---
+  duration_ms: 1.452487
+  type: 'test'
+  ...
+# Subtest: every standard question has Hindi and Marathi; edited ones do not
+ok 11 - every standard question has Hindi and Marathi; edited ones do not
+  ---
+  duration_ms: 0.239119
+  type: 'test'
+  ...
+# Subtest: translation must keep numbers and names
+ok 12 - translation must keep numbers and names
+  ---
+  duration_ms: 0.360825
+  type: 'test'
+  ...
+# Subtest: Devanagari evidence is located and split
+ok 13 - Devanagari evidence is located and split
+  ---
+  duration_ms: 0.783754
+  type: 'test'
+  ...
+# Subtest: workflow in three languages, permissions, expiry, revoke
+ok 14 - workflow in three languages, permissions, expiry, revoke
+  ---
+  duration_ms: 11.411048
+  type: 'test'
+  ...
+# (node:1946) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/deps.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: rule chain is only suggested
+ok 15 - rule chain is only suggested
+  ---
+  duration_ms: 6.994607
+  type: 'test'
+  ...
+# Subtest: client wording is stated
+ok 16 - client wording is stated
+  ---
+  duration_ms: 3.077881
+  type: 'test'
+  ...
+# Subtest: before and after
+ok 17 - before and after
+  ---
+  duration_ms: 0.348929
+  type: 'test'
+  ...
+# Subtest: no invented links
+ok 18 - no invented links
+  ---
+  duration_ms: 0.264776
+  type: 'test'
+  ...
+# Subtest: cycles and indirect needs
+ok 19 - cycles and indirect needs
+  ---
+  duration_ms: 0.225111
+  type: 'test'
+  ...
+# Subtest: a stated loop is reported by graph checks
+ok 20 - a stated loop is reported by graph checks
+  ---
+  duration_ms: 5.91547
+  type: 'test'
+  ...
+# Subtest: accepted suggestion is unclear, unquoted and survives re-analysis
+ok 21 - accepted suggestion is unclear, unquoted and survives re-analysis
+  ---
+  duration_ms: 0.564963
+  type: 'test'
+  ...
+# Subtest: rejecting and asking add nothing and can be undone
+ok 22 - rejecting and asking add nothing and can be undone
+  ---
+  duration_ms: 0.128806
+  type: 'test'
+  ...
+# Subtest: large graph builds and validates quickly
+ok 23 - large graph builds and validates quickly
+  ---
+  duration_ms: 17.172875
+  type: 'test'
+  ...
+# Subtest: your own wording is never treated as client wording
+ok 24 - your own wording is never treated as client wording
+  ---
+  duration_ms: 0.438491
+  type: 'test'
+  ...
+# (node:1953) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/engine.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: quote locating tolerates case, spacing and curly quotes but not part words
+ok 25 - quote locating tolerates case, spacing and curly quotes but not part words
+  ---
+  duration_ms: 1.48383
+  type: 'test'
+  ...
+# Subtest: unsupported points are removed
+ok 26 - unsupported points are removed
+  ---
+  duration_ms: 8.922711
+  type: 'test'
+  ...
+# Subtest: assumption guard: tentative is not Confirmed
+ok 27 - assumption guard: tentative is not Confirmed
+  ---
+  duration_ms: 2.812987
+  type: 'test'
+  ...
+# Subtest: assumption guard: conditional is not Confirmed
+ok 28 - assumption guard: conditional is not Confirmed
+  ---
+  duration_ms: 0.789413
+  type: 'test'
+  ...
+# Subtest: assumption guard: vague is not Confirmed
+ok 29 - assumption guard: vague is not Confirmed
+  ---
+  duration_ms: 0.813833
+  type: 'test'
+  ...
+# Subtest: assumption guard: negated is not Confirmed
+ok 30 - assumption guard: negated is not Confirmed
+  ---
+  duration_ms: 0.270431
+  type: 'test'
+  ...
+# Subtest: assumption guard: invented detail is not Confirmed
+ok 31 - assumption guard: invented detail is not Confirmed
+  ---
+  duration_ms: 0.802457
+  type: 'test'
+  ...
+# Subtest: assumption guard: invented number is not Confirmed
+ok 32 - assumption guard: invented number is not Confirmed
+  ---
+  duration_ms: 0.837116
+  type: 'test'
+  ...
+# Subtest: a clear statement and a stated exclusion stay Confirmed
+ok 33 - a clear statement and a stated exclusion stay Confirmed
+  ---
+  duration_ms: 0.827522
+  type: 'test'
+  ...
+# Subtest: conflicting page counts are Conflicting, with both statements
+ok 34 - conflicting page counts are Conflicting, with both statements
+  ---
+  duration_ms: 1.153233
+  type: 'test'
+  ...
+# Subtest: input validation
+ok 35 - input validation
+  ---
+  duration_ms: 1.165606
+  type: 'test'
+  ...
+# Subtest: missing key
+ok 36 - missing key
+  ---
+  duration_ms: 0.566466
+  type: 'test'
+  ...
+# Subtest: key goes in a header, not the URL
+ok 37 - key goes in a header, not the URL
+  ---
+  duration_ms: 24.624642
+  type: 'test'
+  ...
+# Subtest: malformed JSON is retried once, then reported
+ok 38 - malformed JSON is retried once, then reported
+  ---
+  duration_ms: 2.310139
+  type: 'test'
+  ...
+# Subtest: rate limit, bad key and server errors
+ok 39 - rate limit, bad key and server errors
+  ---
+  duration_ms: 1504.269883
+  type: 'test'
+  ...
+# Subtest: timeout
+ok 40 - timeout
+  ---
+  duration_ms: 20.886331
+  type: 'test'
+  ...
+# Subtest: demo mode is labelled, unrated and valid for every sample
+ok 41 - demo mode is labelled, unrated and valid for every sample
+  ---
+  duration_ms: 26.260041
+  type: 'test'
+  ...
+# (node:1961) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/estimate.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: complexity levels
+ok 42 - complexity levels
+  ---
+  duration_ms: 1.993799
+  type: 'test'
+  ...
+# Subtest: effort and duration grow with project size
+ok 43 - effort and duration grow with project size
+  ---
+  duration_ms: 2.110384
+  type: 'test'
+  ...
+# Subtest: empty, negated, budget and unconfirmed items add no work
+ok 44 - empty, negated, budget and unconfirmed items add no work
+  ---
+  duration_ms: 0.164591
+  type: 'test'
+  ...
+# Subtest: team size changes duration, not effort
+ok 45 - team size changes duration, not effort
+  ---
+  duration_ms: 0.513524
+  type: 'test'
+  ...
+# Subtest: edits, additions, removals, rate and deadline
+ok 46 - edits, additions, removals, rate and deadline
+  ---
+  duration_ms: 0.23841
+  type: 'test'
+  ...
+# Subtest: phase order and critical path
+ok 47 - phase order and critical path
+  ---
+  duration_ms: 0.252025
+  type: 'test'
+  ...
+# Subtest: bad saved plan falls back; report never promises
+ok 48 - bad saved plan falls back; report never promises
+  ---
+  duration_ms: 30.041033
+  type: 'test'
+  ...
+# (node:1968) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/final.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the sample reply resolves both conflicts and keeps the original request
+ok 49 - the sample reply resolves both conflicts and keeps the original request
+  ---
+  duration_ms: 45.566472
+  type: 'test'
+  ...
+# Subtest: a demo-mode reply labels an AI-analysed project
+ok 50 - a demo-mode reply labels an AI-analysed project
+  ---
+  duration_ms: 7.444589
+  type: 'test'
+  ...
+# Subtest: "the design" as a noun is not read as the objective
+ok 51 - "the design" as a noun is not read as the objective
+  ---
+  duration_ms: 0.199679
+  type: 'test'
+  ...
+# Subtest: the schema sent to Gemini has no size limits, and answers are still validated
+ok 52 - the schema sent to Gemini has no size limits, and answers are still validated
+  ---
+  duration_ms: 38.498548
+  type: 'test'
+  ...
+# (node:1976) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/gemini-reliability.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: timeout
+ok 53 - timeout
+  ---
+  duration_ms: 32.792875
+  type: 'test'
+  ...
+# Subtest: missing key and rejected request
+ok 54 - missing key and rejected request
+  ---
+  duration_ms: 21.625251
+  type: 'test'
+  ...
+# Subtest: missing field, invalid classification and unexpected shapes
+ok 55 - missing field, invalid classification and unexpected shapes
+  ---
+  duration_ms: 4.260002
+  type: 'test'
+  ...
+# Subtest: only invented evidence is an error; an empty answer shows gaps, nothing confirmed
+ok 56 - only invented evidence is an error; an empty answer shows gaps, nothing confirmed
+  ---
+  duration_ms: 12.842434
+  type: 'test'
+  ...
+# Subtest: the app’s rules override a model that claims certainty
+ok 57 - the app’s rules override a model that claims certainty
+  ---
+  duration_ms: 3.172728
+  type: 'test'
+  ...
+# Subtest: a specific AI question is used once
+ok 58 - a specific AI question is used once
+  ---
+  duration_ms: 4.653818
+  type: 'test'
+  ...
+# Subtest: browser code never touches the key or the Gemini module
+ok 59 - browser code never touches the key or the Gemini module
+  ---
+  duration_ms: 5.910883
+  type: 'test'
+  ...
+# (node:1984) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/gemini.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: busy server is retried once, then succeeds
+ok 60 - busy server is retried once, then succeeds
+  ---
+  duration_ms: 42.518757
+  type: 'test'
+  ...
+# Subtest: still busy gives an error, never demo results
+ok 61 - still busy gives an error, never demo results
+  ---
+  duration_ms: 11.930207
+  type: 'test'
+  ...
+# Subtest: invalid key and quota are not retried
+ok 62 - invalid key and quota are not retried
+  ---
+  duration_ms: 1.556078
+  type: 'test'
+  ...
+# Subtest: network failure, invalid JSON and wrong shape are rejected
+ok 63 - network failure, invalid JSON and wrong shape are rejected
+  ---
+  duration_ms: 9.927443
+  type: 'test'
+  ...
+# Subtest: invented evidence is discarded and vague wording is not confirmed
+ok 64 - invented evidence is discarded and vague wording is not confirmed
+  ---
+  duration_ms: 1.943058
+  type: 'test'
+  ...
+# Subtest: empty and over-long input are refused
+ok 65 - empty and over-long input are refused
+  ---
+  duration_ms: 0.487926
+  type: 'test'
+  ...
+# (node:1992) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/graph.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: small: sample project traces both ways
+ok 66 - small: sample project traces both ways
+  ---
+  duration_ms: 38.992405
+  type: 'test'
+  ...
+# Subtest: empty project gives no requirements
+ok 67 - empty project gives no requirements
+  ---
+  duration_ms: 0.572317
+  type: 'test'
+  ...
+# Subtest: conflicts, missing evidence, superseded and approval
+ok 68 - conflicts, missing evidence, superseded and approval
+  ---
+  duration_ms: 1.364916
+  type: 'test'
+  ...
+# Subtest: dependencies start suggested and can be verified
+ok 69 - dependencies start suggested and can be verified
+  ---
+  duration_ms: 4.849627
+  type: 'test'
+  ...
+# Subtest: large: 600 requirements build quickly
+ok 70 - large: 600 requirements build quickly
+  ---
+  duration_ms: 35.717256
+  type: 'test'
+  ...
+# (node:1999) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/health.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: nothing recorded earns nothing
+ok 71 - nothing recorded earns nothing
+  ---
+  duration_ms: 3.677018
+  type: 'test'
+  ...
+# Subtest: review alone cannot make a project ready
+ok 72 - review alone cannot make a project ready
+  ---
+  duration_ms: 0.473629
+  type: 'test'
+  ...
+# Subtest: a conflict blocks readiness
+ok 73 - a conflict blocks readiness
+  ---
+  duration_ms: 1.046763
+  type: 'test'
+  ...
+# Subtest: sample report is labelled demo and bounded
+ok 74 - sample report is labelled demo and bounded
+  ---
+  duration_ms: 41.615135
+  type: 'test'
+  ...
+# (node:2006) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/integration.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: every sample survives the whole workflow
+ok 75 - every sample survives the whole workflow
+  ---
+  duration_ms: 81.538914
+  type: 'test'
+  ...
+# (node:2013) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/intelligence.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: I want customers to order products online.
+ok 76 - I want customers to order products online.
+  ---
+  duration_ms: 17.499789
+  type: 'test'
+  ...
+# Subtest: We need online fee payment for parents.
+ok 77 - We need online fee payment for parents.
+  ---
+  duration_ms: 3.210431
+  type: 'test'
+  ...
+# Subtest: No online payment is needed. Just show our menu.
+ok 78 - No online payment is needed. Just show our menu.
+  ---
+  duration_ms: 1.120796
+  type: 'test'
+  ...
+# Subtest: Students must log in to see marks.
+ok 79 - Students must log in to see marks.
+  ---
+  duration_ms: 0.712794
+  type: 'test'
+  ...
+# Subtest: Patients should book appointments.
+ok 80 - Patients should book appointments.
+  ---
+  duration_ms: 0.444532
+  type: 'test'
+  ...
+# Subtest: Staff should upload invoices.
+ok 81 - Staff should upload invoices.
+  ---
+  duration_ms: 0.40255
+  type: 'test'
+  ...
+# Subtest: The app must work offline.
+ok 82 - The app must work offline.
+  ---
+  duration_ms: 0.38691
+  type: 'test'
+  ...
+# Subtest: Send reminders to members.
+ok 83 - Send reminders to members.
+  ---
+  duration_ms: 0.306044
+  type: 'test'
+  ...
+# Subtest: Launch in 30 days. We need delivery in 60 days.
+ok 84 - Launch in 30 days. We need delivery in 60 days.
+  ---
+  duration_ms: 1.7061
+  type: 'test'
+  ...
+# Subtest: Our budget is ₹20,000. The total budget is ₹50,000.
+ok 85 - Our budget is ₹20,000. The total budget is ₹50,000.
+  ---
+  duration_ms: 7.133433
+  type: 'test'
+  ...
+# Subtest: Keep it minimal. We also want lots of animations.
+ok 86 - Keep it minimal. We also want lots of animations.
+  ---
+  duration_ms: 0.590698
+  type: 'test'
+  ...
+# Subtest: The app is Android only. It should also run on iPhone.
+ok 87 - The app is Android only. It should also run on iPhone.
+  ---
+  duration_ms: 0.366575
+  type: 'test'
+  ...
+# Subtest: Only the admin can add products. Customers can add products too.
+ok 88 - Only the admin can add products. Customers can add products too.
+  ---
+  duration_ms: 0.478694
+  type: 'test'
+  ...
+# Subtest: We need a website urgently.
+ok 89 - We need a website urgently.
+  ---
+  duration_ms: 0.286057
+  type: 'test'
+  ...
+# Subtest: It must integrate with our existing software.
+ok 90 - It must integrate with our existing software.
+  ---
+  duration_ms: 0.227049
+  type: 'test'
+  ...
+# Subtest: Build a simple portfolio website.
+ok 91 - Build a simple portfolio website.
+  ---
+  duration_ms: 0.342494
+  type: 'test'
+  ...
+# Subtest: AI suggestions need a real quote and never become requirements
+ok 92 - AI suggestions need a real quote and never become requirements
+  ---
+  duration_ms: 40.746062
+  type: 'test'
+  ...
+# (node:2021) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/manage.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: every commitment pattern is detected
+ok 93 - every commitment pattern is detected
+  ---
+  duration_ms: 7.443221
+  type: 'test'
+  ...
+# Subtest: manual change is recorded, undoable and marked in the brief
+ok 94 - manual change is recorded, undoable and marked in the brief
+  ---
+  duration_ms: 10.456436
+  type: 'test'
+  ...
+# Subtest: a missing item cannot be confirmed without content
+ok 95 - a missing item cannot be confirmed without content
+  ---
+  duration_ms: 3.035664
+  type: 'test'
+  ...
+# Subtest: resolved items leave the question list
+ok 96 - resolved items leave the question list
+  ---
+  duration_ms: 0.723671
+  type: 'test'
+  ...
+# Subtest: re-analysis keeps manual work and explains a changed label
+ok 97 - re-analysis keeps manual work and explains a changed label
+  ---
+  duration_ms: 1.001638
+  type: 'test'
+  ...
+# Subtest: model conflicts need two pieces of evidence
+ok 98 - model conflicts need two pieces of evidence
+  ---
+  duration_ms: 0.616752
+  type: 'test'
+  ...
+# Subtest: repeated points keep the more cautious label
+ok 99 - repeated points keep the more cautious label
+  ---
+  duration_ms: 0.264899
+  type: 'test'
+  ...
+# (node:2028) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/match.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Users should be able to sign in -> Customers must be able to log into their accounts
+ok 100 - Users should be able to sign in -> Customers must be able to log into their accounts
+  ---
+  duration_ms: 12.505207
+  type: 'test'
+  ...
+# Subtest: Users should be able to sign in -> Members can login
+ok 101 - Users should be able to sign in -> Members can login
+  ---
+  duration_ms: 4.149197
+  type: 'test'
+  ...
+# Subtest: Users should be able to sign in -> Visitors need to authenticate
+ok 102 - Users should be able to sign in -> Visitors need to authenticate
+  ---
+  duration_ms: 0.70549
+  type: 'test'
+  ...
+# Subtest: Users should be able to sign in -> Users should be able to sign in
+ok 103 - Users should be able to sign in -> Users should be able to sign in
+  ---
+  duration_ms: 0.505048
+  type: 'test'
+  ...
+# Subtest: Users should be able to sign in -> Users can sign in with Google
+ok 104 - Users should be able to sign in -> Users can sign in with Google
+  ---
+  duration_ms: 0.893201
+  type: 'test'
+  ...
+# Subtest: Users should be able to sign in -> Guests can order without login
+ok 105 - Users should be able to sign in -> Guests can order without login
+  ---
+  duration_ms: 0.454484
+  type: 'test'
+  ...
+# Subtest: Users should be able to sign in -> Remove the login
+ok 106 - Users should be able to sign in -> Remove the login
+  ---
+  duration_ms: 0.495718
+  type: 'test'
+  ...
+# Subtest: Users should be able to sign in -> Add a search bar
+ok 107 - Users should be able to sign in -> Add a search bar
+  ---
+  duration_ms: 0.446519
+  type: 'test'
+  ...
+# Subtest: Customers can pay online -> Customers can pay using credit cards and UPI
+ok 108 - Customers can pay online -> Customers can pay using credit cards and UPI
+  ---
+  duration_ms: 0.873565
+  type: 'test'
+  ...
+# Subtest: Customers can pay online -> Online payment is needed
+ok 109 - Customers can pay online -> Online payment is needed
+  ---
+  duration_ms: 0.807605
+  type: 'test'
+  ...
+# Subtest: Customers can pay online -> Shoppers need a checkout
+ok 110 - Customers can pay online -> Shoppers need a checkout
+  ---
+  duration_ms: 0.396828
+  type: 'test'
+  ...
+# Subtest: Customers can pay online -> We no longer need online payment
+ok 111 - Customers can pay online -> We no longer need online payment
+  ---
+  duration_ms: 0.356039
+  type: 'test'
+  ...
+# Subtest: Customers can pay by card and UPI -> Customers can pay by UPI only
+ok 112 - Customers can pay by card and UPI -> Customers can pay by UPI only
+  ---
+  duration_ms: 1.833898
+  type: 'test'
+  ...
+# Subtest: Customers can pay by card and UPI -> Remove UPI payment
+ok 113 - Customers can pay by card and UPI -> Remove UPI payment
+  ---
+  duration_ms: 0.28537
+  type: 'test'
+  ...
+# Subtest: Customers can pay by card and UPI -> Customers can pay by wallet instead of card
+ok 114 - Customers can pay by card and UPI -> Customers can pay by wallet instead of card
+  ---
+  duration_ms: 0.259366
+  type: 'test'
+  ...
+# Subtest: Photo gallery -> We want image galleries
+ok 115 - Photo gallery -> We want image galleries
+  ---
+  duration_ms: 0.272465
+  type: 'test'
+  ...
+# Subtest: Photo gallery -> A picture gallery please
+ok 116 - Photo gallery -> A picture gallery please
+  ---
+  duration_ms: 0.231577
+  type: 'test'
+  ...
+# Subtest: Photo gallery -> The gallery should show videos
+ok 117 - Photo gallery -> The gallery should show videos
+  ---
+  duration_ms: 0.213732
+  type: 'test'
+  ...
+# Subtest: Contact form -> An enquiry form is needed
+ok 118 - Contact form -> An enquiry form is needed
+  ---
+  duration_ms: 0.20156
+  type: 'test'
+  ...
+# Subtest: Contact form -> Contact forms
+ok 119 - Contact form -> Contact forms
+  ---
+  duration_ms: 0.197937
+  type: 'test'
+  ...
+# Subtest: Show our favourite colours -> Show our favorite colors
+ok 120 - Show our favourite colours -> Show our favorite colors
+  ---
+  duration_ms: 0.249144
+  type: 'test'
+  ...
+# Subtest: Organise the product catalogue -> Organize the product catalogue
+ok 121 - Organise the product catalogue -> Organize the product catalogue
+  ---
+  duration_ms: 0.24007
+  type: 'test'
+  ...
+# Subtest: Customer testimonials -> Customer testimonals
+ok 122 - Customer testimonials -> Customer testimonals
+  ---
+  duration_ms: 0.291974
+  type: 'test'
+  ...
+# Subtest: Appointment booking -> Bookings for appointments
+ok 123 - Appointment booking -> Bookings for appointments
+  ---
+  duration_ms: 0.487247
+  type: 'test'
+  ...
+# Subtest: Product catalogue -> Product catalogue with filters
+ok 124 - Product catalogue -> Product catalogue with filters
+  ---
+  duration_ms: 0.276153
+  type: 'test'
+  ...
+# Subtest: Product catalogue -> Add delivery tracking
+ok 125 - Product catalogue -> Add delivery tracking
+  ---
+  duration_ms: 0.293155
+  type: 'test'
+  ...
+# Subtest: Student list -> Add a student login
+ok 126 - Student list -> Add a student login
+  ---
+  duration_ms: 0.308603
+  type: 'test'
+  ...
+# Subtest: Email notifications -> Email alerts
+ok 127 - Email notifications -> Email alerts
+  ---
+  duration_ms: 0.245418
+  type: 'test'
+  ...
+# Subtest: Email notifications -> Email and SMS alerts
+ok 128 - Email notifications -> Email and SMS alerts
+  ---
+  duration_ms: 0.235976
+  type: 'test'
+  ...
+# Subtest: Admin panel -> An admin dashboard
+ok 129 - Admin panel -> An admin dashboard
+  ---
+  duration_ms: 0.270627
+  type: 'test'
+  ...
+# Subtest: The gallery is public -> The gallery must be private
+ok 130 - The gallery is public -> The gallery must be private
+  ---
+  duration_ms: 0.252462
+  type: 'test'
+  ...
+# Subtest: The course is free -> The course is paid
+ok 131 - The course is free -> The course is paid
+  ---
+  duration_ms: 0.229079
+  type: 'test'
+  ...
+# Subtest: Sign up is optional -> Sign up is mandatory
+ok 132 - Sign up is optional -> Sign up is mandatory
+  ---
+  duration_ms: 0.235286
+  type: 'test'
+  ...
+# Subtest: No blog -> Add a news section
+ok 133 - No blog -> Add a news section
+  ---
+  duration_ms: 0.303363
+  type: 'test'
+  ...
+# Subtest: Android app -> A mobile application
+ok 134 - Android app -> A mobile application
+  ---
+  duration_ms: 0.269538
+  type: 'test'
+  ...
+# (node:2035) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/multilingual.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: language: We need a booking website.
+ok 135 - language: We need a booking website.
+  ---
+  duration_ms: 1.08111
+  type: 'test'
+  ...
+# Subtest: language: हमें एक वेबसाइट चाहिए।
+ok 136 - language: हमें एक वेबसाइट चाहिए।
+  ---
+  duration_ms: 0.228083
+  type: 'test'
+  ...
+# Subtest: language: ग्राहक ऑनलाइन ऑर्डर कर सकें
+ok 137 - language: ग्राहक ऑनलाइन ऑर्डर कर सकें
+  ---
+  duration_ms: 0.074006
+  type: 'test'
+  ...
+# Subtest: language: आम्हाला एक वेबसाइट पाहिजे.
+ok 138 - language: आम्हाला एक वेबसाइट पाहिजे.
+  ---
+  duration_ms: 0.062285
+  type: 'test'
+  ...
+# Subtest: language: ग्राहकांना ऑर्डर करता यावी
+ok 139 - language: ग्राहकांना ऑर्डर करता यावी
+  ---
+  duration_ms: 0.119379
+  type: 'test'
+  ...
+# Subtest: language: हमें login और payment dashboard चाहिए
+ok 140 - language: हमें login और payment dashboard चाहिए
+  ---
+  duration_ms: 0.105604
+  type: 'test'
+  ...
+# Subtest: language: आम्हाला admin panel आणि UPI payment हवे
+ok 141 - language: आम्हाला admin panel आणि UPI payment हवे
+  ---
+  duration_ms: 0.153143
+  type: 'test'
+  ...
+# Subtest: language: Customers should book online, और हमें reminder भी चाहिए
+ok 142 - language: Customers should book online, और हमें reminder भी चाहिए
+  ---
+  duration_ms: 0.071903
+  type: 'test'
+  ...
+# Subtest: language: Please build a salon site, आम्हाला बुकिंग पाहिजे
+ok 143 - language: Please build a salon site, आम्हाला बुकिंग पाहिजे
+  ---
+  duration_ms: 0.245374
+  type: 'test'
+  ...
+# Subtest: language: Humein ek website chahiye
+ok 144 - language: Humein ek website chahiye
+  ---
+  duration_ms: 0.307557
+  type: 'test'
+  ...
+# Subtest: not confirmed: शायद ब्लॉग जोड़ेंगे
+ok 145 - not confirmed: शायद ब्लॉग जोड़ेंगे
+  ---
+  duration_ms: 7.119377
+  type: 'test'
+  ...
+# Subtest: not confirmed: अगर बजट रहा तो चैट
+ok 146 - not confirmed: अगर बजट रहा तो चैट
+  ---
+  duration_ms: 3.805575
+  type: 'test'
+  ...
+# Subtest: not confirmed: ऐप बाद में बनाएँगे
+ok 147 - not confirmed: ऐप बाद में बनाएँगे
+  ---
+  duration_ms: 0.163399
+  type: 'test'
+  ...
+# Subtest: not confirmed: गैलरी जरूरी नहीं है
+ok 148 - not confirmed: गैलरी जरूरी नहीं है
+  ---
+  duration_ms: 0.074197
+  type: 'test'
+  ...
+# Subtest: not confirmed: हो सकता है पेमेंट चाहिए
+ok 149 - not confirmed: हो सकता है पेमेंट चाहिए
+  ---
+  duration_ms: 0.051367
+  type: 'test'
+  ...
+# Subtest: not confirmed: मंज़ूरी के बाद SMS
+ok 150 - not confirmed: मंज़ूरी के बाद SMS
+  ---
+  duration_ms: 0.084383
+  type: 'test'
+  ...
+# Subtest: not confirmed: कदाचित ब्लॉग जोडू
+ok 151 - not confirmed: कदाचित ब्लॉग जोडू
+  ---
+  duration_ms: 0.045526
+  type: 'test'
+  ...
+# Subtest: not confirmed: जर बजेट असेल तर चॅट
+ok 152 - not confirmed: जर बजेट असेल तर चॅट
+  ---
+  duration_ms: 0.609782
+  type: 'test'
+  ...
+# Subtest: not confirmed: ॲप भविष्यात हवे
+ok 153 - not confirmed: ॲप भविष्यात हवे
+  ---
+  duration_ms: 0.085428
+  type: 'test'
+  ...
+# Subtest: not confirmed: गॅलरी आवश्यक नाही
+ok 154 - not confirmed: गॅलरी आवश्यक नाही
+  ---
+  duration_ms: 0.049422
+  type: 'test'
+  ...
+# Subtest: not confirmed: शक्य असल्यास SMS
+ok 155 - not confirmed: शक्य असल्यास SMS
+  ---
+  duration_ms: 0.047483
+  type: 'test'
+  ...
+# Subtest: not confirmed: पेमेंट नंतर पाहू
+ok 156 - not confirmed: पेमेंट नंतर पाहू
+  ---
+  duration_ms: 0.042668
+  type: 'test'
+  ...
+# Subtest: not confirmed: Payment शायद later
+ok 157 - not confirmed: Payment शायद later
+  ---
+  duration_ms: 0.081995
+  type: 'test'
+  ...
+# Subtest: firm: हमें ऑनलाइन बुकिंग चाहिए
+ok 158 - firm: हमें ऑनलाइन बुकिंग चाहिए
+  ---
+  duration_ms: 0.424613
+  type: 'test'
+  ...
+# Subtest: firm: भुगतान नहीं चाहिए
+ok 159 - firm: भुगतान नहीं चाहिए
+  ---
+  duration_ms: 0.05596
+  type: 'test'
+  ...
+# Subtest: firm: आम्हाला ऑनलाइन बुकिंग पाहिजे
+ok 160 - firm: आम्हाला ऑनलाइन बुकिंग पाहिजे
+  ---
+  duration_ms: 0.097805
+  type: 'test'
+  ...
+# Subtest: firm: पेमेंट नको
+ok 161 - firm: पेमेंट नको
+  ---
+  duration_ms: 0.050658
+  type: 'test'
+  ...
+# Subtest: firm: डिलिव्हरीनंतर देखभाल हवी
+ok 162 - firm: डिलिव्हरीनंतर देखभाल हवी
+  ---
+  duration_ms: 0.042416
+  type: 'test'
+  ...
+# Subtest: facts: Budget ₹25,000 -> बजट ₹25,000 है
+ok 163 - facts: Budget ₹25,000 -> बजट ₹25,000 है
+  ---
+  duration_ms: 0.246619
+  type: 'test'
+  ...
+# Subtest: facts: Budget ₹25,000 -> बजट ₹२५,००० है
+ok 164 - facts: Budget ₹25,000 -> बजट ₹२५,००० है
+  ---
+  duration_ms: 0.057675
+  type: 'test'
+  ...
+# Subtest: facts: Budget ₹25,000 -> बजट ₹20,000 है
+ok 165 - facts: Budget ₹25,000 -> बजट ₹20,000 है
+  ---
+  duration_ms: 0.03873
+  type: 'test'
+  ...
+# Subtest: facts: Use UPI -> UPI वापरा
+ok 166 - facts: Use UPI -> UPI वापरा
+  ---
+  duration_ms: 0.078545
+  type: 'test'
+  ...
+# Subtest: facts: Use UPI -> यूपीआई वापरें
+ok 167 - facts: Use UPI -> यूपीआई वापरें
+  ---
+  duration_ms: 0.0394
+  type: 'test'
+  ...
+# Subtest: facts: Pay $50 -> 50 भरें
+ok 168 - facts: Pay $50 -> 50 भरें
+  ---
+  duration_ms: 0.038892
+  type: 'test'
+  ...
+# Subtest: facts: 5 pages in 5 days -> 5 दिन में पेज
+ok 169 - facts: 5 pages in 5 days -> 5 दिन में पेज
+  ---
+  duration_ms: 0.090776
+  type: 'test'
+  ...
+# (node:2042) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/questions.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: website: supplied details are not reported missing
+ok 170 - website: supplied details are not reported missing
+  ---
+  duration_ms: 30.250855
+  type: 'test'
+  ...
+# Subtest: mobile: supplied details are not reported missing
+ok 171 - mobile: supplied details are not reported missing
+  ---
+  duration_ms: 7.435322
+  type: 'test'
+  ...
+# Subtest: ecommerce: supplied details are not reported missing
+ok 172 - ecommerce: supplied details are not reported missing
+  ---
+  duration_ms: 2.480371
+  type: 'test'
+  ...
+# Subtest: general: supplied details are not reported missing
+ok 173 - general: supplied details are not reported missing
+  ---
+  duration_ms: 1.893209
+  type: 'test'
+  ...
+# Subtest: e-commerce treats payment as critical when missing
+ok 174 - e-commerce treats payment as critical when missing
+  ---
+  duration_ms: 0.4628
+  type: 'test'
+  ...
+# Subtest: conflicts and tentative payment are high-risk
+ok 175 - conflicts and tentative payment are high-risk
+  ---
+  duration_ms: 1.338924
+  type: 'test'
+  ...
+# Subtest: edit, delete, answer, custom and report
+ok 176 - edit, delete, answer, custom and report
+  ---
+  duration_ms: 1.902016
+  type: 'test'
+  ...
+# Subtest: confirming an item removes its question
+ok 177 - confirming an item removes its question
+  ---
+  duration_ms: 0.475212
+  type: 'test'
+  ...
+# Subtest: one statement does not leak into unrelated topics
+ok 178 - one statement does not leak into unrelated topics
+  ---
+  duration_ms: 3.461064
+  type: 'test'
+  ...
+# Subtest: clear exclusions, offline wishes and plain actions are read correctly
+ok 179 - clear exclusions, offline wishes and plain actions are read correctly
+  ---
+  duration_ms: 1.01613
+  type: 'test'
+  ...
+# Subtest: tentative statements get a now-or-later question
+ok 180 - tentative statements get a now-or-later question
+  ---
+  duration_ms: 0.749005
+  type: 'test'
+  ...
+# (node:2049) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/routes.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:2049) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/src/app/api/analyze/route.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:2049) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# Subtest: analyze: an undeclared huge body is cut off early
+ok 181 - analyze: an undeclared huge body is cut off early
+  ---
+  duration_ms: 22.727419
+  type: 'test'
+  ...
+# Subtest: analyze: malformed JSON and bad UTF-8 give 400
+ok 182 - analyze: malformed JSON and bad UTF-8 give 400
+  ---
+  duration_ms: 1.705944
+  type: 'test'
+  ...
+# Subtest: analyze: other websites are refused
+ok 183 - analyze: other websites are refused
+  ---
+  duration_ms: 0.486132
+  type: 'test'
+  ...
+# Subtest: translate: an undeclared huge body is cut off early
+ok 184 - translate: an undeclared huge body is cut off early
+  ---
+  duration_ms: 0.641733
+  type: 'test'
+  ...
+# Subtest: translate: malformed JSON and bad UTF-8 give 400
+ok 185 - translate: malformed JSON and bad UTF-8 give 400
+  ---
+  duration_ms: 1.092074
+  type: 'test'
+  ...
+# Subtest: translate: other websites are refused
+ok 186 - translate: other websites are refused
+  ---
+  duration_ms: 0.249582
+  type: 'test'
+  ...
+# Subtest: share: an undeclared huge body is cut off early
+ok 187 - share: an undeclared huge body is cut off early
+  ---
+  duration_ms: 0.789043
+  type: 'test'
+  ...
+# Subtest: share: malformed JSON and bad UTF-8 give 400
+ok 188 - share: malformed JSON and bad UTF-8 give 400
+  ---
+  duration_ms: 0.815772
+  type: 'test'
+  ...
+# Subtest: share: other websites are refused
+ok 189 - share: other websites are refused
+  ---
+  duration_ms: 0.245726
+  type: 'test'
+  ...
+# Subtest: valid demo analysis still works
+ok 190 - valid demo analysis still works
+  ---
+  duration_ms: 16.749043
+  type: 'test'
+  ...
+# Subtest: forged forwarding headers do not create new allowances
+ok 191 - forged forwarding headers do not create new allowances
+  ---
+  duration_ms: 2.284377
+  type: 'test'
+  ...
+# Subtest: behind a trusted proxy each client has its own limit
+ok 192 - behind a trusted proxy each client has its own limit
+  ---
+  duration_ms: 3.346391
+  type: 'test'
+  ...
+# Subtest: the key is not sent to an insecure address
+ok 193 - the key is not sent to an insecure address
+  ---
+  duration_ms: 1.206547
+  type: 'test'
+  ...
+# Subtest: client address: only trusted values count
+ok 194 - client address: only trusted values count
+  ---
+  duration_ms: 5.290544
+  type: 'test'
+  ...
+# Subtest: a slow body times out; unsafe model names are refused
+ok 195 - a slow body times out; unsafe model names are refused
+  ---
+  duration_ms: 61.916221
+  type: 'test'
+  ...
+# Subtest: share: one client’s failed guesses do not block another
+ok 196 - share: one client’s failed guesses do not block another
+  ---
+  duration_ms: 13.924386
+  type: 'test'
+  ...
+# Subtest: an invalid proxy setting is refused, not guessed
+ok 197 - an invalid proxy setting is refused, not guessed
+  ---
+  duration_ms: 0.396964
+  type: 'test'
+  ...
+# Subtest: health reports whether limits are shared
+ok 198 - health reports whether limits are shared
+  ---
+  duration_ms: 14.91235
+  type: 'test'
+  ...
+# Subtest: the cross-site check is not authentication
+ok 199 - the cross-site check is not authentication
+  ---
+  duration_ms: 3.203614
+  type: 'test'
+  ...
+# Subtest: a broken chain is refused by every route instead of joining the shared limit
+ok 200 - a broken chain is refused by every route instead of joining the shared limit
+  ---
+  duration_ms: 0.339605
+  type: 'test'
+  ...
+# (node:2058) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/scenarios.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Maybe we can add online payment later.
+ok 201 - Maybe we can add online payment later.
+  ---
+  duration_ms: 15.545269
+  type: 'test'
+  ...
+# Subtest: The website must have a login system.
+ok 202 - The website must have a login system.
+  ---
+  duration_ms: 5.283967
+  type: 'test'
+  ...
+# Subtest: The project should launch in 30 days. We need delivery in 60 days.
+ok 203 - The project should launch in 30 days. We need delivery in 60 days.
+  ---
+  duration_ms: 2.24678
+  type: 'test'
+  ...
+# Subtest: Build a modern website quickly.
+ok 204 - Build a modern website quickly.
+  ---
+  duration_ms: 0.654996
+  type: 'test'
+  ...
+# Subtest: Maybe we pay approx. Rs. 40,000 for the booking page.
+ok 205 - Maybe we pay approx. Rs. 40,000 for the booking page.
+  ---
+  duration_ms: 0.881534
+  type: 'test'
+  ...
+# Subtest: We would prefer a gallery, preferably with captions.
+ok 206 - We would prefer a gallery, preferably with captions.
+  ---
+  duration_ms: 0.450637
+  type: 'test'
+  ...
+# Subtest: Online payment. Maybe later.
+ok 207 - Online payment. Maybe later.
+  ---
+  duration_ms: 0.630055
+  type: 'test'
+  ...
+# Subtest: The store needs a cart and login, but a blog is optional.
+ok 208 - The store needs a cart and login, but a blog is optional.
+  ---
+  duration_ms: 0.800888
+  type: 'test'
+  ...
+# Subtest: Chat is required, subject to approval from our director.
+ok 209 - Chat is required, subject to approval from our director.
+  ---
+  duration_ms: 0.716806
+  type: 'test'
+  ...
+# Subtest: We might need notifications.
+ok 210 - We might need notifications.
+  ---
+  duration_ms: 0.803986
+  type: 'test'
+  ...
+# Subtest: Perhaps a contact form. We are not sure about reviews.
+ok 211 - Perhaps a contact form. We are not sure about reviews.
+  ---
+  duration_ms: 0.695597
+  type: 'test'
+  ...
+# Subtest: Include search if possible.
+ok 212 - Include search if possible.
+  ---
+  duration_ms: 1.914649
+  type: 'test'
+  ...
+# Subtest: We do not need payments. Customers can pay online through payment links.
+ok 213 - We do not need payments. Customers can pay online through payment links.
+  ---
+  duration_ms: 0.901621
+  type: 'test'
+  ...
+# Subtest: Our budget is ₹40,000. We can spend ₹60,000 on this.
+ok 214 - Our budget is ₹40,000. We can spend ₹60,000 on this.
+  ---
+  duration_ms: 6.805917
+  type: 'test'
+  ...
+# Subtest: Need a 5-page site. Keep it to one page.
+ok 215 - Need a 5-page site. Keep it to one page.
+  ---
+  duration_ms: 0.773075
+  type: 'test'
+  ...
+# Subtest: Delivery by 10 March. The launch is by 25 March.
+ok 216 - Delivery by 10 March. The launch is by 25 March.
+  ---
+  duration_ms: 3.940784
+  type: 'test'
+  ...
+# Subtest: Could you make us a website with a booking system?
+ok 217 - Could you make us a website with a booking system?
+  ---
+  duration_ms: 0.537186
+  type: 'test'
+  ...
+# Subtest: Deliver the beta in 2 weeks and finish the project in 6 weeks.
+ok 218 - Deliver the beta in 2 weeks and finish the project in 6 weeks.
+  ---
+  duration_ms: 0.548701
+  type: 'test'
+  ...
+# Subtest: The app must work offline. No chat. Deliver within 45 days.
+ok 219 - The app must work offline. No chat. Deliver within 45 days.
+  ---
+  duration_ms: 2.083891
+  type: 'test'
+  ...
+# Subtest: Login is needed, and maybe a blog.
+ok 220 - Login is needed, and maybe a blog.
+  ---
+  duration_ms: 0.572479
+  type: 'test'
+  ...
+# Subtest: We need a gallery. Maybe a blog.
+ok 221 - We need a gallery. Maybe a blog.
+  ---
+  duration_ms: 0.564633
+  type: 'test'
+  ...
+# Subtest: We need it no later than 12 April.
+ok 222 - We need it no later than 12 April.
+  ---
+  duration_ms: 0.961741
+  type: 'test'
+  ...
+# (node:2065) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/scope.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Please keep the contact form.
+ok 223 - Please keep the contact form.
+  ---
+  duration_ms: 9.85262
+  type: 'test'
+  ...
+# Subtest: Remove the photo gallery.
+ok 224 - Remove the photo gallery.
+  ---
+  duration_ms: 3.730661
+  type: 'test'
+  ...
+# Subtest: We also need online payment.
+ok 225 - We also need online payment.
+  ---
+  duration_ms: 1.178437
+  type: 'test'
+  ...
+# Subtest: Add a student login.
+ok 226 - Add a student login.
+  ---
+  duration_ms: 0.726134
+  type: 'test'
+  ...
+# Subtest: Add a blog section.
+ok 227 - Add a blog section.
+  ---
+  duration_ms: 0.537229
+  type: 'test'
+  ...
+# Subtest: We need it ready in 2 weeks.
+ok 228 - We need it ready in 2 weeks.
+  ---
+  duration_ms: 0.703594
+  type: 'test'
+  ...
+# Subtest: We need it ready in 6 weeks.
+ok 229 - We need it ready in 6 weeks.
+  ---
+  duration_ms: 0.264837
+  type: 'test'
+  ...
+# Subtest: The budget is ₹15,000 now.
+ok 230 - The budget is ₹15,000 now.
+  ---
+  duration_ms: 4.73395
+  type: 'test'
+  ...
+# Subtest: We want 8 pages.
+ok 231 - We want 8 pages.
+  ---
+  duration_ms: 0.508954
+  type: 'test'
+  ...
+# Subtest: We want 3 pages.
+ok 232 - We want 3 pages.
+  ---
+  duration_ms: 0.438381
+  type: 'test'
+  ...
+# Subtest: The gallery should also have video.
+ok 233 - The gallery should also have video.
+  ---
+  duration_ms: 0.471968
+  type: 'test'
+  ...
+# Subtest: We don’t need a chat box.
+ok 234 - We don’t need a chat box.
+  ---
+  duration_ms: 0.389684
+  type: 'test'
+  ...
+# Subtest: a baseline needs approval
+ok 235 - a baseline needs approval
+  ---
+  duration_ms: 17.207321
+  type: 'test'
+  ...
+# Subtest: decisions never change a baseline; a new version is explicit and keeps the old one
+ok 236 - decisions never change a baseline; a new version is explicit and keeps the old one
+  ---
+  duration_ms: 1.189521
+  type: 'test'
+  ...
+# (node:2072) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/share-security.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: malformed and unknown tokens get the same answer
+ok 237 - malformed and unknown tokens get the same answer
+  ---
+  duration_ms: 2.579719
+  type: 'test'
+  ...
+# Subtest: guessing is limited without locking out a valid link
+ok 238 - guessing is limited without locking out a valid link
+  ---
+  duration_ms: 2.292694
+  type: 'test'
+  ...
+# Subtest: one link is limited to 60 requests a minute
+ok 239 - one link is limited to 60 requests a minute
+  ---
+  duration_ms: 1.399769
+  type: 'test'
+  ...
+# Subtest: new links are limited
+ok 240 - new links are limited
+  ---
+  duration_ms: 6.380882
+  type: 'test'
+  ...
+# Subtest: one project cannot touch another; no hashes or tokens are exposed
+ok 241 - one project cannot touch another; no hashes or tokens are exposed
+  ---
+  duration_ms: 2.624024
+  type: 'test'
+  ...
+# Subtest: repeat submissions are stored once
+ok 242 - repeat submissions are stored once
+  ---
+  duration_ms: 1.749019
+  type: 'test'
+  ...
+# Subtest: a client approval request does not approve anything
+ok 243 - a client approval request does not approve anything
+  ---
+  duration_ms: 0.944255
+  type: 'test'
+  ...
+# Subtest: revoked and expired links stay closed; history survives
+ok 244 - revoked and expired links stay closed; history survives
+  ---
+  duration_ms: 2.817681
+  type: 'test'
+  ...
+# Subtest: damaged or unwritable storage gives an error, not a crash
+ok 245 - damaged or unwritable storage gives an error, not a crash
+  ---
+  duration_ms: 0.407141
+  type: 'test'
+  ...
+# (node:2079) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/stabilise.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: one, two and three trusted proxies
+ok 246 - one, two and three trusted proxies
+  ---
+  duration_ms: 26.431429
+  type: 'test'
+  ...
+# Subtest: ports and IPv4-mapped forms give one identity
+ok 247 - ports and IPv4-mapped forms give one identity
+  ---
+  duration_ms: 0.313161
+  type: 'test'
+  ...
+# Subtest: hop settings are validated
+ok 248 - hop settings are validated
+  ---
+  duration_ms: 0.158581
+  type: 'test'
+  ...
+# Subtest: several processes writing at once lose nothing
+ok 249 - several processes writing at once lose nothing
+  ---
+  duration_ms: 528.316241
+  type: 'test'
+  ...
+# Subtest: a lock left by a dead process is cleared; a live one is respected
+ok 250 - a lock left by a dead process is cleared; a live one is respected
+  ---
+  duration_ms: 2041.59328
+  type: 'test'
+  ...
+# Subtest: the previous version is kept as a backup
+ok 251 - the previous version is kept as a backup
+  ---
+  duration_ms: 1.928633
+  type: 'test'
+  ...
+# Subtest: different clients keep different identities
+ok 252 - different clients keep different identities
+  ---
+  duration_ms: 0.829289
+  type: 'test'
+  ...
+# (node:2115) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/audit/briefready/tests/workflow.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /home/claude/audit/briefready/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: brief has all 19 sections and invents nothing
+ok 253 - brief has all 19 sections and invents nothing
+  ---
+  duration_ms: 20.025278
+  type: 'test'
+  ...
+# Subtest: edits, removal, custom sections and approval
+ok 254 - edits, removal, custom sections and approval
+  ---
+  duration_ms: 5.185149
+  type: 'test'
+  ...
+# Subtest: trace shows used, open and unused sentences and links them to items
+ok 255 - trace shows used, open and unused sentences and links them to items
+  ---
+  duration_ms: 1.579424
+  type: 'test'
+  ...
+# Subtest: reply fills gaps, settles open points and keeps the original
+ok 256 - reply fills gaps, settles open points and keeps the original
+  ---
+  duration_ms: 10.941693
+  type: 'test'
+  ...
+# Subtest: a changed date becomes a conflict, a repeat does nothing
+ok 257 - a changed date becomes a conflict, a repeat does nothing
+  ---
+  duration_ms: 4.063712
+  type: 'test'
+  ...
+# Subtest: numbered short answers use the question they answer
+ok 258 - numbered short answers use the question they answer
+  ---
+  duration_ms: 1.041321
+  type: 'test'
+  ...
+# Subtest: tentative replies stay unclear and rejected changes are not applied
+ok 259 - tentative replies stay unclear and rejected changes are not applied
+  ---
+  duration_ms: 1.826525
+  type: 'test'
+  ...
+# Subtest: resolved points are not "awaiting", and constraints are not technology
+ok 260 - resolved points are not "awaiting", and constraints are not technology
+  ---
+  duration_ms: 0.971278
+  type: 'test'
+  ...
+1..260
+# tests 260
+# suites 0
+# pass 260
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9976.682347
