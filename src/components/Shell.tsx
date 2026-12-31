@@ -5,10 +5,9 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { useStore } from './store';
 
 const NAV = [
-  ['/', 'Dashboard'], ['/new', 'New analysis'], ['/projects', 'My projects'],
-  ['/checklist', 'Requirement checklist'], ['/briefs', 'Generated briefs'],
-  ['/settings', 'Settings'], ['/help', 'Help and about'],
+  ['/', 'Home'], ['/new', 'New request'], ['/projects', 'My projects'], ['/help', 'Help'],
 ] as const;
+const MORE = [['/checklist', 'Checklist'], ['/briefs', 'Saved briefs'], ['/settings', 'Settings']] as const;
 
 export function Shell({ children }: { children: ReactNode }) {
   const path = usePathname();
@@ -22,7 +21,7 @@ export function Shell({ children }: { children: ReactNode }) {
   }, [open]);
   if (path === '/client') return <main className="mx-auto max-w-3xl p-4">{children}</main>;
   const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
-  const title = NAV.find(([h]) => active(h))?.[1] ?? 'BriefReady';
+  const title = [...NAV, ...MORE].find(([h]) => active(h))?.[1] ?? 'BriefReady';
 
   return (
     <div className="min-h-dvh lg:grid lg:grid-cols-[16rem_1fr] print:block">
@@ -31,9 +30,9 @@ export function Shell({ children }: { children: ReactNode }) {
         <p className="hidden px-3 text-2xl font-bold lg:block">BriefReady</p>
         <p className="mb-6 hidden px-3 text-sm text-blue-200 lg:block">Nothing assumed. Nothing lost.</p>
         <nav aria-label="Main">
-          {NAV.map(([href, label]) => (
+          {[...NAV, ...MORE].map(([href, label]) => (
             <Link key={href} href={href} onClick={() => setOpen(false)} aria-current={active(href) ? 'page' : undefined}
-              className={`mb-1 block rounded-md px-3 py-2.5 ${active(href) ? 'bg-brand font-semibold' : 'text-blue-100 hover:bg-white/10'}`}>
+              className={`${href === MORE[0][0] ? 'mt-4 border-t border-white/20 pt-4 ' : ''}mb-1 block rounded-md px-3 py-2.5 ${active(href) ? 'bg-brand font-semibold' : 'text-blue-100 hover:bg-white/10'}`}>
               {label}
             </Link>
           ))}
@@ -45,7 +44,7 @@ export function Shell({ children }: { children: ReactNode }) {
             {open ? 'Close' : 'Menu'}
           </button>
           <p className="truncate font-semibold">{title}</p>
-          <Link href="/new" className="btn ml-auto shrink-0">New analysis</Link>
+          <Link href="/new" className="btn ml-auto shrink-0">New request</Link>
         </header>
         <main id="content" tabIndex={-1} className="mx-auto max-w-5xl p-4 lg:p-8">
           {error && <p role="alert" className="note mb-4 border-missing">{error}</p>}

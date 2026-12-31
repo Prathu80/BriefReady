@@ -111,7 +111,7 @@ export function RequestForm({ project, onDone }: { project?: Project; onDone: (i
         </p>
         <div className="flex flex-wrap gap-3">
           <button className="btn">{busy ? 'Analysing…' : 'Analyse request'}</button>
-          <button type="button" className="btn-quiet" onClick={() => run('demo')}>Run demo mode (not AI)</button>
+          {live === false && <button type="button" className="btn-quiet" onClick={() => run('demo')}>Run demo mode (not AI)</button>}
           <button type="button" className="btn-quiet" onClick={saveOnly}>Save without analysing</button>
           <button type="button" className="btn-quiet" onClick={() => { setRequest(''); setProblem(null); draft({ request: '' }); }}>Clear request</button>
         </div>
